@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "name": "Tharun",
+      "age": 18,
+      "city": "Kanyakumari"
+    },
+    {
+      "id": "3",
+      "name": "Sanjay Gandhi",
+      "age": 19,
+      "city": "Ramnad"
+    },
+    {
+      "id": "4",
+      "name": "Padmacharan",
+      "age": 18,
+      "city": "Erode"
+    },
+    {
+      "id": "6",
+      "name": "Ashwar",
+      "age": 19,
+      "city": "Metupalayam"
+    },
+    {
+      "id": "7",
+      "name": "Sasikumar",
+      "age": 20,
+      "city": "Pollachi"
+    },
+    {
+      "name": "kjnbv",
+      "age": 19,
+      "city": "Thenkasi",
+      "id": "8"
+    },
+    {
+      "id": "9",
+      "name": "Ashok kumar",
+      "age": 19,
+      "city": "Madurai"
+    },
+    {
+      "id": "10",
+      "name": "Nishanth",
+      "age": 19,
+      "city": "Coimabatore"
+    },
+    {
+      "id": "12",
+      "name": "Velmurugan",
+      "age": 19,
+      "city": "Udumalaipettai"
+    },
+    {
+      "id": "13",
+      "name": "Jinu Krishnan",
+      "age": 25,
+      "city": "Coimbatore"
+    },
+    {
+      "id": "14",
+      "name": "Manoj kumar",
+      "age": 30,
+      "city": "Coimbatore"
+    },
+    {
+      "id": "15",
+      "name": "Dharanidaran",
+      "age": 19,
+      "city": "Puliyampatti"
+    }
+  ]
+}
